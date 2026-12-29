@@ -18,7 +18,7 @@ what manner of study you are aiming to facilitate in the software that you build
 
 ## Cross-references
 Phrase-level cross-references from the Treasury of Scripture Knowledge, re-anchored to each translation's
-(KJV, BSB, AOV, Segond 21) own wording and versification, with multi-verse references kept whole. 
+(KJV, BSB, AOV, LSG, Segond 21) own wording and versification, with multi-verse references kept whole. 
 Published as TSV and JSON. Public domain (CC0 1.0).
 
 → [bible-cross-references](https://github.com/CrossReferences-org/bible-cross-references)  
